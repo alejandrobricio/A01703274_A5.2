@@ -1,0 +1,6 @@
+Sales Computation Results
+-------------------------
+Processed items: 44
+Skipped (not found): 0
+TOTAL COST: 169478.22
+Elapsed time (s): 0.000582
